@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#172554">
+<title>English Learning Hub | Unit 1 & 2</title>
+<style>
+:root{--navy:#172554;--blue:#2563eb;--sky:#dbeafe;--cream:#fffdf7;--ink:#1f2937;--muted:#64748b;--line:#e2e8f0;--mint:#d1fae5;--gold:#fbbf24}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#f5f7fb;color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.65}
+header{background:linear-gradient(125deg,#172554,#1d4ed8 70%,#38bdf8);color:white;padding:24px max(5vw,20px) 58px}
+nav{max-width:1120px;margin:auto;display:flex;align-items:center;justify-content:space-between;gap:15px;flex-wrap:wrap}
+.brand{font-weight:850;letter-spacing:.3px;font-size:1.1rem}.navlinks{display:flex;gap:8px;flex-wrap:wrap}.navlinks a{color:#eaf2ff;text-decoration:none;padding:8px 12px;border-radius:999px;font-size:.9rem}.navlinks a:hover{background:#ffffff25}
+.hero{max-width:1120px;margin:54px auto 0}.eyebrow{text-transform:uppercase;letter-spacing:2px;font-size:.78rem;font-weight:800;color:#bfdbfe}.hero h1{font-size:clamp(2.2rem,6vw,4.6rem);line-height:1.05;max-width:800px;margin:12px 0}.hero p{max-width:650px;color:#e0ecff;font-size:1.05rem}.student{display:inline-block;margin-top:14px;background:#ffffff1c;border:1px solid #ffffff45;padding:10px 15px;border-radius:14px}
+main{max-width:1120px;margin:-28px auto 60px;padding:0 18px}.quick{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.quick a{background:white;padding:18px;border-radius:18px;text-decoration:none;color:var(--ink);box-shadow:0 8px 25px #0f172a0b;border:1px solid var(--line)}.quick strong{display:block;color:var(--navy);font-size:1.05rem}.quick span{color:var(--muted);font-size:.88rem}
+section{scroll-margin-top:20px;margin-top:34px}.section-head{display:flex;align-items:end;justify-content:space-between;gap:15px;margin-bottom:16px}.section-head h2{margin:0;color:var(--navy);font-size:clamp(1.6rem,4vw,2.25rem)}.section-head p{margin:3px 0 0;color:var(--muted)}
+.panel{background:white;border:1px solid var(--line);border-radius:20px;padding:22px;margin:14px 0;box-shadow:0 7px 24px #0f172a08}.unit-label{display:inline-block;background:var(--sky);color:#1d4ed8;font-weight:800;font-size:.78rem;padding:5px 10px;border-radius:999px}.panel h3{margin:9px 0;color:var(--navy)}.panel h4{margin:18px 0 7px;color:#1e40af}.two{display:grid;grid-template-columns:1fr 1fr;gap:14px}.formula{background:#f1f5f9;border-left:4px solid var(--blue);padding:12px 15px;border-radius:10px;overflow-wrap:anywhere;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.92rem}.note{background:#fffbeb;border:1px solid #fde68a;padding:12px 15px;border-radius:12px;color:#78350f}.examples li{margin:5px 0}.muted{color:var(--muted)}.chips{display:flex;flex-wrap:wrap;gap:8px}.chip{background:#eff6ff;color:#1e40af;padding:6px 10px;border-radius:9px;font-size:.9rem}
+table{border-collapse:collapse;width:100%;margin:10px 0;font-size:.94rem}th,td{text-align:left;padding:10px;border-bottom:1px solid var(--line);vertical-align:top}th{background:#eff6ff;color:#1e3a8a}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}.tab{border:1px solid #bfdbfe;background:white;color:#1e40af;border-radius:999px;padding:9px 14px;font-weight:700;cursor:pointer}.tab.active{background:var(--navy);color:white;border-color:var(--navy)}.tab-content{display:none}.tab-content.active{display:block}
+.vocab{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}.word{border:1px solid var(--line);padding:12px;border-radius:12px;background:#fcfdff}.word b{color:#1e40af}.word small{display:block;color:var(--muted);margin-top:3px}
+.quiz-q{padding:15px 0;border-bottom:1px solid var(--line)}.quiz-q p{font-weight:700;margin:0 0 8px}.quiz-q label{display:block;padding:5px 8px;border-radius:8px;cursor:pointer}.quiz-q label:hover{background:#f1f5f9}.quiz-q input{margin-right:8px;accent-color:#2563eb}.quiz-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}.btn{border:0;background:var(--blue);color:white;padding:11px 17px;border-radius:11px;font-weight:800;cursor:pointer}.btn.secondary{background:#e2e8f0;color:#1e293b}.result{margin-top:14px;padding:14px;border-radius:12px;background:#eff6ff;display:none}.result.show{display:block}.footer{text-align:center;color:var(--muted);padding:30px 15px}
+@media(max-width:700px){.quick,.two{grid-template-columns:1fr}.vocab{grid-template-columns:1fr}.hero{margin-top:38px}.section-head{display:block}.panel{padding:17px}header{padding-bottom:48px}.navlinks{gap:2px}.navlinks a{font-size:.82rem;padding:7px 9px}}
+</style>
+</head>
+<body>
+<header>
+<nav><div class="brand">✦ ENGLISH LEARNING HUB</div><div class="navlinks">
+<a href="#home">Home</a><a href="#unit1">Unit 1</a><a href="#unit2">Unit 2</a><a href="#modal">Modal Verbs</a><a href="#quiz">Quiz</a>
+</div></nav>
+<div class="hero" id="home">
+<div class="eyebrow">Bahasa Inggris Wajib · Class X.4</div>
+<h1>Learn English.<br>Build Your Future.</h1>
+<p>An interactive study guide for textbook Unit 1 “Big Decisions” and Unit 2 “A Hard Life”, with grammar explanations, vocabulary, examples, and practice quizzes.</p>
+<div class="student">👩‍🎓 Student: <b>Assyifa Risqa Farhana</b></div>
+</div>
+</header>
+<main>
+<div class="quick">
+<a href="#unit1"><strong>01 · Big Decisions</strong><span>Talking about the future</span></a>
+<a href="#unit2"><strong>02 · A Hard Life</strong><span>Talking about the past</span></a>
+<a href="#modal"><strong>Extra · Modal Auxiliaries</strong><span>Ability, advice, possibility, and more</span></a>
+</div>
+
+<section id="unit1">
+<div class="section-head"><div><span class="unit-label">TEXTBOOK UNIT 1</span><h2>Big Decisions</h2><p>Talking about the future · Making plans and decisions</p></div></div>
+<div class="panel"><h3>Topic & Theme Overview</h3>
+<p>Unit 1 focuses on important decisions and plans for the future. In this unit, students practise talking about future intentions, arrangements, predictions, and life plans. The speaking functions listed in the textbook contents include talking about the future, complaining, and talking about worrying.</p>
+<div class="chips"><span class="chip">Future plans</span><span class="chip">Life decisions</span><span class="chip">Making changes</span><span class="chip">Complaining</span></div>
+</div>
+<div class="panel"><h3>Grammar Focus 1 · Present Tenses (Review)</h3>
+<p>Present tenses describe habits, facts, and actions happening now. They are reviewed in Unit 1.</p>
+<div class="two">
+<div><h4>Simple Present</h4><div class="formula"> (+) S + V1(s/es) + O<br>(−) S + do/does + not + V1<br>(?) Do/Does + S + V1?</div>
+<p><b>Use:</b> habits, routines, and general facts.</p><p><b>Time markers:</b> always, usually, often, sometimes, every day.</p></div>
+<div><h4>Present Continuous</h4><div class="formula"> (+) S + am/is/are + V-ing<br>(−) S + am/is/are + not + V-ing<br>(?) Am/Is/Are + S + V-ing?</div>
+<p><b>Use:</b> actions happening now or temporary situations.</p><p><b>Time markers:</b> now, right now, at the moment, today.</p></div>
+</div>
+<h4>Examples</h4><ol class="examples"><li>She studies English every evening. (routine)</li><li>They are discussing their future plans now. (happening now)</li><li>My brother does not watch TV every morning. (negative)</li></ol>
+<div class="note">Remember: use <b>does</b> with he, she, and it. After do/does, use the base verb (V1).</div>
+</div>
+<div class="panel"><h3>Grammar Focus 2 · Future Tenses (Review)</h3>
+<p>Future forms are used to talk about predictions, plans, intentions, and arrangements.</p>
+<h4>1. Will</h4><div class="formula">(+) S + will + V1<br>(−) S + will not (won't) + V1<br>(?) Will + S + V1?</div>
+<p><b>Use:</b> predictions, spontaneous decisions, and promises. Common markers: tomorrow, next week, soon, in the future.</p>
+<h4>2. Be going to</h4><div class="formula">(+) S + am/is/are + going to + V1<br>(−) S + am/is/are + not + going to + V1<br>(?) Am/Is/Are + S + going to + V1?</div>
+<p><b>Use:</b> intentions or plans already decided, and predictions based on present evidence.</p>
+<h4>3. Present Continuous for arrangements</h4><div class="formula">(+) S + am/is/are + V-ing<br>(−) S + am/is/are + not + V-ing<br>(?) Am/Is/Are + S + V-ing?</div>
+<p><b>Use:</b> definite personal arrangements, usually with a future time expression.</p>
+<h4>Examples</h4><ol class="examples"><li>I think our team will win the competition.</li><li>She is going to study medicine after school.</li><li>We are meeting our teacher tomorrow.</li></ol>
+</div>
+<div class="panel"><h3>Key Vocabulary · Unit 1</h3><p class="muted">Vocabulary connected with decisions, changes, and future plans.</p>
+<div class="vocab">
+<div class="word"><b>decision</b> — keputusan<small>I have to make an important decision.</small></div>
+<div class="word"><b>future</b> — masa depan<small>She thinks about her future.</small></div>
+<div class="word"><b>plan</b> — rencana<small>They plan to travel next year.</small></div>
+<div class="word"><b>change</b> — perubahan / mengubah<small>He wants to change his habits.</small></div>
+<div class="word"><b>goal</b> — tujuan<small>My goal is to enter university.</small></div>
+<div class="word"><b>intention</b> — niat<small>Her intention is to help others.</small></div>
+<div class="word"><b>choice</b> — pilihan<small>This is a difficult choice.</small></div>
+<div class="word"><b>opportunity</b> — kesempatan<small>It is a good opportunity to learn.</small></div>
+<div class="word"><b>arrangement</b> — pengaturan / janji yang sudah diatur<small>We have an arrangement for Friday.</small></div>
+<div class="word"><b>prediction</b> — prediksi<small>His prediction may come true.</small></div>
+<div class="word"><b>worry</b> — khawatir<small>Do not worry about the exam.</small></div>
+<div class="word"><b>complain</b> — mengeluh<small>Customers sometimes complain about delays.</small></div>
+<div class="word"><b>improve</b> — meningkatkan<small>I want to improve my English.</small></div>
+<div class="word"><b>life plan</b> — rencana hidup<small>Everyone can have a different life plan.</small></div>
+<div class="word"><b>decide</b> — memutuskan<small>They decide to work together.</small></div>
+</div></div>
+</section>
+
+<section id="unit2">
+<div class="section-head"><div><span class="unit-label">TEXTBOOK UNIT 2</span><h2>A Hard Life</h2><p>Talking about the past · Describing past experiences</p></div></div>
+<div class="panel"><h3>Topic & Theme Overview</h3>
+<p>Unit 2 focuses on talking about the past and describing experiences or situations that happened before now. Students practise choosing past tenses to tell events, describe background situations, and talk about past habits or states.</p>
+<div class="chips"><span class="chip">Past experiences</span><span class="chip">Narratives</span><span class="chip">Descriptive verbs</span><span class="chip">Time periods</span></div>
+</div>
+<div class="panel"><h3>Grammar Focus 1 · Narrative Tenses (Review)</h3>
+<p>Narrative tenses help us tell stories and describe events in the past.</p>
+<h4>1. Past Simple</h4><div class="formula">(+) S + V2 + O<br>(−) S + did not + V1 + O<br>(?) Did + S + V1 + O?</div>
+<p><b>Use:</b> completed actions in the past. Markers: yesterday, last night, two days ago, in 2010.</p>
+<h4>2. Past Continuous</h4><div class="formula">(+) S + was/were + V-ing<br>(−) S + was/were + not + V-ing<br>(?) Was/Were + S + V-ing?</div>
+<p><b>Use:</b> an action in progress at a particular time in the past; often gives background to another event. Markers: while, when, at 8 p.m. yesterday.</p>
+<h4>3. Past Perfect</h4><div class="formula">(+) S + had + V3<br>(−) S + had not + V3<br>(?) Had + S + V3?</div>
+<p><b>Use:</b> an action completed before another past action. Markers: before, after, by the time, already.</p>
+<h4>Examples</h4><ol class="examples"><li>We visited our grandmother last weekend.</li><li>I was reading when the phone rang.</li><li>They had eaten before the guests arrived.</li></ol>
+<div class="note">In a narrative, Past Continuous often gives the background, Past Simple tells the main event, and Past Perfect shows which past action happened earlier.</div>
+</div>
+<div class="panel"><h3>Grammar Focus 2 · Would and Used to</h3>
+<p>Both forms can describe repeated past actions, but their uses are not exactly the same.</p>
+<div class="two">
+<div><h4>Used to</h4><div class="formula">(+) S + used to + V1<br>(−) S + did not use to + V1<br>(?) Did + S + use to + V1?</div><p>Used for past habits or past states that are no longer true.</p></div>
+<div><h4>Would</h4><div class="formula">(+) S + would + V1<br>(−) S + would not + V1<br>(?) Would + S + V1?</div><p>Used for repeated past actions, especially in stories. It is not normally used for past states.</p></div>
+</div>
+<h4>Examples</h4><ol class="examples"><li>I used to live in a small village. (past state)</li><li>When we were children, we would play outside every afternoon. (repeated action)</li><li>She didn't use to enjoy reading, but now she loves it.</li></ol>
+</div>
+<div class="panel"><h3>Key Vocabulary · Unit 2</h3><p class="muted">Vocabulary connected with past experiences, descriptions, and time.</p>
+<div class="vocab">
+<div class="word"><b>struggle</b> — berjuang / kesulitan<small>They struggled to find a solution.</small></div>
+<div class="word"><b>survive</b> — bertahan hidup<small>The family worked hard to survive.</small></div>
+<div class="word"><b>poverty</b> — kemiskinan<small>Poverty can make life difficult.</small></div>
+<div class="word"><b>experience</b> — pengalaman<small>It was an unforgettable experience.</small></div>
+<div class="word"><b>brave</b> — berani<small>The brave girl helped her neighbour.</small></div>
+<div class="word"><b>exhausted</b> — sangat lelah<small>He felt exhausted after working all day.</small></div>
+<div class="word"><b>lonely</b> — kesepian<small>She felt lonely in the new town.</small></div>
+<div class="word"><b>difficult</b> — sulit<small>It was a difficult period for them.</small></div>
+<div class="word"><b>journey</b> — perjalanan<small>Their journey took several days.</small></div>
+<div class="word"><b>childhood</b> — masa kanak-kanak<small>He remembers his childhood clearly.</small></div>
+<div class="word"><b>decade</b> — dasawarsa (10 tahun)<small>The town changed over a decade.</small></div>
+<div class="word"><b>century</b> — abad (100 tahun)<small>The building is over a century old.</small></div>
+<div class="word"><b>ancient</b> — kuno<small>They visited an ancient city.</small></div>
+<div class="word"><b>recently</b> — baru-baru ini<small>I recently read her story.</small></div>
+<div class="word"><b>stranger</b> — orang asing / tidak dikenal<small>A stranger offered to help.</small></div>
+</div>
+<p class="muted">Note: This vocabulary list is a learning selection based on the unit themes, not a verified transcription of the textbook's complete word list.</p>
+</div>
+</section>
+
+<section id="modal">
+<div class="section-head"><div><span class="unit-label">EXTRA GRAMMAR</span><h2>Modal Auxiliary Verbs</h2><p>Modal verbs help express ability, permission, possibility, advice, obligation, and more.</p></div></div>
+<div class="panel"><h3>What are modal auxiliary verbs?</h3><p>Modal auxiliary verbs are helping verbs placed before the base form of a main verb (V1). They add meaning such as ability, possibility, permission, advice, or necessity.</p>
+<div class="formula">Subject + modal + V1 + (object/complement)</div>
+<div class="note">Important rules: modal verbs do not take -s/-es; the main verb stays in V1; use <b>not</b> to make a negative sentence; move the modal before the subject to make a question.</div>
+<h3>Common Modal Verbs</h3>
+<table><thead><tr><th>Modal</th><th>Function</th><th>Example</th></tr></thead><tbody>
+<tr><td>can</td><td>ability / permission</td><td>I can speak English.</td></tr>
+<tr><td>could</td><td>past ability / polite request / possibility</td><td>Could you help me?</td></tr>
+<tr><td>may</td><td>permission / possibility</td><td>It may rain today.</td></tr>
+<tr><td>might</td><td>weaker possibility</td><td>She might join us later.</td></tr>
+<tr><td>must</td><td>strong obligation / logical conclusion</td><td>You must wear a seat belt.</td></tr>
+<tr><td>should</td><td>advice / recommendation</td><td>You should study regularly.</td></tr>
+<tr><td>will</td><td>future / willingness</td><td>I will call you tomorrow.</td></tr>
+<tr><td>would</td><td>polite request / hypothetical situation / past repeated action</td><td>Would you open the window?</td></tr>
+<tr><td>shall</td><td>offers or suggestions (often with I/we)</td><td>Shall we start?</td></tr>
+<tr><td>ought to</td><td>advice / moral duty</td><td>You ought to respect others.</td></tr>
+</tbody></table>
+<h3>Sentence Patterns</h3>
+<div class="two"><div><h4>Affirmative (+)</h4><div class="formula">S + modal + V1<br>She can swim.</div></div><div><h4>Negative (−)</h4><div class="formula">S + modal + not + V1<br>She cannot swim.</div></div><div><h4>Interrogative (?)</h4><div class="formula">Modal + S + V1?<br>Can she swim?</div></div><div><h4>Short answers</h4><div class="formula">Yes, she can.<br>No, she can't.</div></div></div>
+<h3>More Examples</h3><ol class="examples"><li>Students should listen carefully to the teacher. (advice)</li><li>May I borrow your dictionary? (permission)</li><li>He might visit his uncle next weekend. (possibility)</li><li>We must finish the project on time. (obligation)</li><li>Could you explain this sentence, please? (polite request)</li></ol>
+</div>
+</section>
+
+<section id="quiz">
+<div class="section-head"><div><span class="unit-label">TEST YOUR KNOWLEDGE</span><h2>Interactive Practice Quiz</h2><p>10 multiple-choice questions · 5 from each unit</p></div></div>
+<div class="panel">
+<div class="tabs"><button class="tab active" data-tab="quiz1">Unit 1 · Questions 1–5</button><button class="tab" data-tab="quiz2">Unit 2 · Questions 6–10</button><button class="tab" data-tab="quizall">All Questions</button></div>
+<div id="quizContent" class="tab-content active"></div>
+<div class="quiz-actions"><button class="btn" id="checkBtn">Check My Answers</button><button class="btn secondary" id="resetBtn">Reset Quiz</button></div>
+<div class="result" id="result" aria-live="polite"></div>
+</div>
+</section>
+<div class="panel"><h3>Study Reminder</h3><p>This website is a student-made study guide based on the visible textbook contents page and general English grammar explanations. Please compare detailed grammar points and vocabulary with the full textbook before final submission. Add or replace vocabulary with the exact words from your Unit 1 and Unit 2 pages if your teacher expects textbook-specific lists.</p></div>
+</main>
+<footer class="footer">Made for English Wajib · Class X.4 · Assyifa Risqa Farhana<br>Keep learning, keep improving! ✨</footer>
+<script>
+const questions=[
+{u:1,q:"My sister _____ to study medicine after graduation.",o:["is going","going","go","are going"],a:0,e:"Use am/is/are + going to + V1 for a decided plan."},
+{u:1,q:"Look at those dark clouds! It _____ rain.",o:["will to","is going to","going","does"],a:1,e:"Be going to can express a prediction based on present evidence."},
+{u:1,q:"He _____ football every Saturday.",o:["play","plays","playing","is play"],a:1,e:"Simple Present uses V1+s/es with he, she, or it."},
+{u:1,q:"We _____ our cousins at 5 p.m. tomorrow; it is arranged.",o:["meet","met","are meeting","meets"],a:2,e:"Present Continuous can describe a definite future arrangement."},
+{u:1,q:"Choose the correct negative sentence.",o:["She will not forget the meeting.","She will not forgets the meeting.","She not will forget the meeting.","She will not forgetting the meeting."],a:0,e:"The pattern is S + will not + V1."},
+{u:2,q:"They _____ their grandmother yesterday.",o:["visit","visiting","visited","visits"],a:2,e:"Past Simple uses V2 for completed past actions."},
+{u:2,q:"I _____ dinner when the lights went out.",o:["cooked","was cooking","have cooked","am cooking"],a:1,e:"Past Continuous describes an action in progress when another event happened."},
+{u:2,q:"By the time we arrived, the film _____.",o:["starts","has started","had started","starting"],a:2,e:"Past Perfect shows an action completed before another past action."},
+{u:2,q:"I _____ live near the beach, but now I live in the city.",o:["use to","used to","would to","using to"],a:1,e:"Used to describes a past state or habit that is no longer true."},
+{u:2,q:"When we were children, we _____ play in the garden every evening.",o:["would","will","are","have"],a:0,e:"Would can describe repeated past actions."}
+];
+let currentFilter="all";
+function renderQuiz(filter){currentFilter=filter;const el=document.getElementById("quizContent");el.innerHTML=questions.map((q,i)=>({q,i})).filter(x=>filter==="all"||x.q.u===filter).map(({q,i})=>`<div class="quiz-q"><p>${i+1}. ${q.q}</p>${q.o.map((v,j)=>`<label><input type="radio" name="q${i}" value="${j}">${String.fromCharCode(65+j)}. ${v}</label>`).join("")}<div class="muted" id="feedback${i}"></div></div>`).join("");}
+renderQuiz("all");
+document.querySelectorAll(".tab").forEach(btn=>btn.addEventListener("click",()=>{document.querySelectorAll(".tab").forEach(b=>b.classList.remove("active"));btn.classList.add("active");renderQuiz(btn.dataset.tab==="quiz1"?1:btn.dataset.tab==="quiz2"?2:"all");document.getElementById("result").classList.remove("show");}));
+document.getElementById("checkBtn").addEventListener("click",()=>{let score=0,answered=0;questions.forEach((q,i)=>{const chosen=document.querySelector(`input[name="q${i}"]:checked`);const fb=document.getElementById("feedback"+i);if(fb && chosen){answered++;if(Number(chosen.value)===q.a){score++;fb.textContent="✓ Correct! "+q.e;fb.style.color="#047857";}else{fb.textContent="✗ Not quite. Correct answer: "+q.o[q.a]+". "+q.e;fb.style.color="#b91c1c";}}else if(fb){fb.textContent="Not answered. Correct answer: "+q.o[q.a]+".";fb.style.color="#92400e";}});const r=document.getElementById("result");r.classList.add("show");r.innerHTML=`<b>Your score: ${score}/10 (${score*10}%)</b><br>You answered ${answered} of 10 questions. ${score>=8?"Great work! Keep it up!":score>=5?"Good effort! Review the explanations and try again.":"Keep practising. Read the grammar sections and try once more."}`;});
+document.getElementById("resetBtn").addEventListener("click",()=>{document.querySelectorAll('input[type="radio"]').forEach(x=>x.checked=false);questions.forEach((q,i)=>{const fb=document.getElementById("feedback"+i);if(fb)fb.textContent="";});const r=document.getElementById("result");r.classList.remove("show");r.textContent="";});
+</script>
+</body>
+</html>
